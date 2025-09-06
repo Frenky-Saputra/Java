@@ -48,7 +48,7 @@ class cheft1 implements cheft {
         System.out.println("cheft: Saya meyiapkan makanan");
     }
     public  void makananSiap() {
-        System.out.println("cheft: Makanan siap");
+        System.out.println("cheft: Saya infokan makanan siap");
     }
 }
 // Main class to test the interface
